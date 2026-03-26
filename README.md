@@ -16,6 +16,9 @@ A mini e-commerce frontend built using React.
 - CSS
 - Context API (for cart state)
 
+## Screenshots
+<img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/f22b4462-1050-4ff7-92fe-33a50f68a5a8" />
+
 ## 📂 Folder Structure
 
 ```
@@ -31,10 +34,6 @@ src/
  ├── App.jsx
  └── main.jsx
 ```
-
-## 🌐 Live Demo
-
-👉 https://your-netlify-link.netlify.app
 
 ## ⚙️ Run Locally
 
